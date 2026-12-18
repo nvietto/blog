@@ -299,7 +299,7 @@ Text and figures are licensed under [CC BY 4.0](https://creativecommons.org/lice
 
 ### How to Cite This Post
 
-Vietto, Nicholas. 2026. "Parameterized Quarto Reports with Detroit Crime Data." December 15. https://YOUR-BLOG-URL/param/. ##########
+Vietto, Nicholas. 2026. "Parameterized Quarto Reports with Detroit Crime Data." December 15. https://nvietto.rbind.io/blog/param/
 
 ```bibtex
 @misc{vietto2026param,
@@ -307,7 +307,7 @@ Vietto, Nicholas. 2026. "Parameterized Quarto Reports with Detroit Crime Data." 
   title  = {Parameterized Quarto Reports with Detroit Crime Data},
   year   = {2026},
   month  = {dec},
-  url    = {} 
+  url    = {https://nvietto.rbind.io/blog/param/} 
 }
 ```
 
