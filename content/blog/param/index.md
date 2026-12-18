@@ -248,7 +248,7 @@ Here's what's happening:
 
 - **execute_params** replaces the offense group in the YAML with `i`, so each render gets a different group.  
 
-- **output_file** names each report after its group. I know the code looks scary, but it's more bark than bite. **'[^a-z]+'** is regular expression (regex). It means "^ (caret means "not"") the lowercase letters a-z". So when **string replace all** goes into motion a string like "larceny" will be preserved but things like spaces and / will be taken out and a _ will be subbed in. So, for example, "larceny/theft offenses" becomes "larceny_theft_offenses". And you don't have to master regex to use this. It's just easier if you have variables with completely different characters in the names. For example, the expression "Larceny" or "Assault" aren't similar ordered the same character wise.
+- **output_file** names each report after its offense group. I know the code looks scary, but it's more bark than bite. **'[^a-z]+'** is regular expression (regex). It means "^ (caret means "not"") the lowercase letters a-z". So when **string replace all** goes into motion a string like "larceny" will be preserved but things like spaces and / will be taken out and a _ will be subbed in. So, for example, "larceny/theft offenses" becomes "larceny_theft_offenses". And you don't have to master regex to use this. It's just easier if you have variables with completely different characters in the names. For example, the expression "Larceny" or "Assault" aren't similar ordered the same character wise.
 
 - ***Note**: You don't have to use regex to name the reports. David Keyes shows another way [here](https://rfortherestofus.com/2024/06/parameterized-reporting-quarto)*
 
