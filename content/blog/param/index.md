@@ -138,7 +138,7 @@ For example, here's a snapshot of the analyses from one of my papers (full analy
 
 Also, the output is completely interactive. For example, you can navigate using the table of contents or scroll right to left in your code chunks.
 
-Overall, this document makes other peoples lives easier. Whether you are a graduate student explaining your assignment to your professor or publishing in a high impact journal that (hopefully) requires open code and data. At the end of the day, it make replication easier, which is the whole point of science. 
+Overall, this document makes other people's lives easier. Whether you are a graduate student explaining your assignment to your professor or publishing in a high impact journal that (hopefully) requires open code and data. At the end of the day, it make replication easier, which is the whole point of science. 
 
 
 #### Now That We Know a Wee Bit of Quarto, Let's Dive Into the Report
@@ -269,7 +269,7 @@ You did it! 🎉 Or I hope you were able to! I know it's tough at first but once
 
 ### References 
 
-Ashby, Matthew P. J. 2019. "Studying Crime and Place with the Crime Open Database." *Research Data Journal for the Humanities and Social Sciences*. https://doi.org/10.1163/24523666-00401007.
+Ashby, Matthew P. J. 2019. "Studying Crime and Place with the Crime Open Database." *Research Data Journal for the Humanities and Social Sciences*. https://brill.com/view/journals/rdj/4/1/article-p65_65.xml.
 
 Ashby, Matthew. 2023. "crimedata: Access Crime Data from the Open Crime Database." R package version 0.3.5. November 9. https://pkgs.lesscrime.info/crimedata/index.html.
 
