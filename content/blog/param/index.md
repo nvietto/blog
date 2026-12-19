@@ -1,5 +1,6 @@
 ---
 title: "Parameterized Quarto Reports with Detroit Crime Data"
+excerpt: "A tutorial on how to create parameterized reports with Quarto"
 date: "2026-12-15"
 author: "Nicholas Vietto"
 draft: false
