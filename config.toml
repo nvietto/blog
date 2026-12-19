@@ -140,7 +140,9 @@ enableEmoji = true
     title = "Project Portfolio"
     url = "/project/"
     weight = 3
-
+[services]
+  [services.googleAnalytics]
+    id = "G-N06EQTWBDD"
   
 # see https://gohugo.io/about/hugo-and-gdpr/    
 [privacy]
